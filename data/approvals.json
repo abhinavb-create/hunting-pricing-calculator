@@ -96026,8 +96026,8 @@
     "fileName": "Relentless Innovations-SjapqKPtPP2jYr-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Relentless Innovations",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-11-30T07:00:58.024Z",
     "gmv": 5000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/18FHIKqyqmVAf8N5uMrxHA5_mthWlZsYr/view",
@@ -96523,7 +96523,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1795770789507
+    "timestamp": 1795770789507,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mx2v833xlvlx2n",
