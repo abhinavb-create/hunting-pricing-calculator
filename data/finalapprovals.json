@@ -2125,5 +2125,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-11-26T12:17:02.358Z"
+  },
+  {
+    "requestId": "fa_mx2uyccq33wz9j",
+    "merchantName": "Lining Studio",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1791189019352",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-11-30T05:59:10.347Z"
   }
 ]
