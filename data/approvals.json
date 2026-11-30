@@ -97038,8 +97038,8 @@
     "fileName": "FLOMIZ TECHNO LLP-SMlPZeFmx40IDR-Razorpay-Proposal.pdf",
     "requesterEmail": "sainath.vishnugauri@razorpay.com",
     "merchantName": "FLOMIZ TECHNO LLP",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-11-30T09:29:32.984Z",
     "gmv": 2500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1CFydjoi0axOX5KbE6lbL3b1zYWjEgt1u/view",
@@ -97535,7 +97535,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1796030602670
+    "timestamp": 1796030602670,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mx32gclj8ojbt5",
