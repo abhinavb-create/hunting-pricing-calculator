@@ -2137,5 +2137,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-11-30T05:59:10.347Z"
+  },
+  {
+    "requestId": "fa_mx32utcxd8udj6",
+    "merchantName": "NEOTECRA INDIA PRIVATE LIMITED",
+    "requesterEmail": "sainath.vishnugauri@razorpay.com",
+    "versionIds": "dl_1796020559910",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Competition Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-11-30T09:40:22.692Z"
   }
 ]
