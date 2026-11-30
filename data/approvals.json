@@ -98050,8 +98050,8 @@
     "fileName": "ZUCHIZ PRIVATE LIMITED-NlnQXm8W3mGx78-Razorpay-Proposal.pdf",
     "requesterEmail": "sainath.vishnugauri@razorpay.com",
     "merchantName": "ZUCHIZ PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-11-30T12:30:10.401Z",
     "gmv": 20000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1fWPO7WduN0NymO_G9QZwkRyf43UR90xG/view",
@@ -98547,6 +98547,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796041724128
+    "timestamp": 1796041724128,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
