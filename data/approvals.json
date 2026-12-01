@@ -99060,8 +99060,8 @@
     "fileName": "GLASSONION MENTAL HEALTHCARE-QiGOBj5mQgK9J8-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "GLASSONION MENTAL HEALTHCARE",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "rejected",
+    "resolvedAt": "2026-12-01T06:19:12.952Z",
     "gmv": 1500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1XSbg21OyNXnLaIPIErwL5VNoQz7ZS4pj/view",
@@ -99557,6 +99557,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796100394942
+    "timestamp": 1796100394942,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
