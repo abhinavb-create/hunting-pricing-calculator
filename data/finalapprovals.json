@@ -2281,5 +2281,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-01T11:00:47.166Z"
+  },
+  {
+    "requestId": "fa_mx4n67otj851tn",
+    "merchantName": "Maiia Design",
+    "requesterEmail": "sainath.vishnugauri@razorpay.com",
+    "versionIds": "dl_1796020184658",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Competition Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-01T11:56:52.974Z"
   }
 ]
