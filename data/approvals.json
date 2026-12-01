@@ -100578,8 +100578,8 @@
     "fileName": "AMARAVATHI FOODCORP PRIVATE LIMITED-P0fSEGnWTHCIWr-Razorpay-Proposal.pdf",
     "requesterEmail": "milind.singhbora@razorpay.com",
     "merchantName": "AMARAVATHI FOODCORP PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-01T08:11:21.550Z",
     "gmv": 15000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1Y_F77bdh_CADI8FJszTvuRDArEQPsgsd/view",
@@ -101075,6 +101075,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796112371267
+    "timestamp": 1796112371267,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
