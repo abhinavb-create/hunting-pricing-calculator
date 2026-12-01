@@ -100072,8 +100072,8 @@
     "fileName": "Lakhapp-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "Lakhapp",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "rejected",
+    "resolvedAt": "2026-12-01T08:09:57.470Z",
     "gmv": 3000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/1CN2IQxjDY6z3Jb1I5j7G4LKYLhZLrPbH/view",
@@ -100569,7 +100569,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1796111752365
+    "timestamp": 1796111752365,
+    "leaderNote": "NB - Registration - 40\nAutoDebit - 45",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mx4exa0h42149j",
