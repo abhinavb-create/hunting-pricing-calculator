@@ -99566,8 +99566,8 @@
     "fileName": "Ummeed Housing Finance-Razorpay-Proposal.pdf",
     "requesterEmail": "suman.dash@razorpay.com",
     "merchantName": "Ummeed Housing Finance",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-01T07:05:11.311Z",
     "gmv": 8000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1mtJXKtfwM_MHvJ5sBjIL3KV_HFCmW9ST/view",
@@ -100063,6 +100063,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796107905925
+    "timestamp": 1796107905925,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
