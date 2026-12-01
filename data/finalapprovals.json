@@ -2149,5 +2149,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-11-30T09:40:22.692Z"
+  },
+  {
+    "requestId": "fa_mx4kg0d013g53d",
+    "merchantName": "Kusumvandan",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "ap_mwue1quebgtq1x",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-01T10:40:31.189Z"
   }
 ]
