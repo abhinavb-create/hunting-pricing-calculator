@@ -2221,5 +2221,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-01T10:54:10.655Z"
+  },
+  {
+    "requestId": "fa_mx4kz8ssa87vj4",
+    "merchantName": "Datex Technologies",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1793635822932",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-01T10:55:28.588Z"
   }
 ]
