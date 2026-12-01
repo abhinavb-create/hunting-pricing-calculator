@@ -102094,8 +102094,8 @@
     "fileName": "AVAIA VENTURES PRIVATE LIMITED-RiV0a0Vc5L42KW-Razorpay-Proposal.pdf",
     "requesterEmail": "milind.singhbora@razorpay.com",
     "merchantName": "AVAIA VENTURES PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-01T09:05:21.651Z",
     "gmv": 2500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1hE193MsoXpQ2Yo9bdVC_-fbz0TfuIwU_/view",
@@ -102591,6 +102591,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796114812593
+    "timestamp": 1796114812593,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
