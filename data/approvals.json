@@ -105137,5 +105137,18 @@
     "timestamp": 1796193757716,
     "leaderNote": "",
     "resolvedBy": "suman.dash@razorpay.com"
+  },
+  {
+    "requestId": "mx5rkjxdz1mpxh",
+    "merchantName": "Gulaq's",
+    "requesterEmail": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-02T06:52:15.377Z",
+    "teamGroup": "",
+    "gmv": 0,
+    "slabLabel": "",
+    "timestamp": 1796194335377,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
