@@ -103610,8 +103610,8 @@
     "fileName": "BARODA TAXI CABS PRIVATE LIMITED-BtmroKIfummkUJ-Razorpay-Proposal.pdf",
     "requesterEmail": "prerna.kumari@razorpay.com",
     "merchantName": "BARODA TAXI CABS PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-02T06:01:36.334Z",
     "gmv": 5000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/1bObcYz1ECexuu_lhbCKLR0I5tQPwDYCu/view",
@@ -104107,6 +104107,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796191077782
+    "timestamp": 1796191077782,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
