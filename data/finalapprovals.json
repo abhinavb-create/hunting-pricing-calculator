@@ -2293,5 +2293,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-01T11:56:52.974Z"
+  },
+  {
+    "requestId": "fa_mx5nqvh23qemog",
+    "merchantName": "OFLINEX COMMERCE PRIVATE LIMITED",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1795589204366",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-02T05:00:43.095Z"
   }
 ]
