@@ -104637,8 +104637,8 @@
     "fileName": "Gulaq's-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "Gulaq's",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "rejected",
+    "resolvedAt": "2026-12-02T06:47:59.485Z",
     "gmv": 500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1ZQDHWbsKLvJNzNrfffzZrazi6nKT8J3h/view",
@@ -105134,6 +105134,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796193757716
+    "timestamp": 1796193757716,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
