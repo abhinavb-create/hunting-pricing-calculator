@@ -104618,5 +104618,18 @@
     "timestamp": 1796192360582,
     "leaderNote": "",
     "resolvedBy": "suman.dash@razorpay.com"
+  },
+  {
+    "requestId": "mx5qmgsxxwh0d5",
+    "merchantName": "Vama Studio",
+    "requesterEmail": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-02T06:22:18.081Z",
+    "teamGroup": "",
+    "gmv": 0,
+    "slabLabel": "",
+    "timestamp": 1796192538081,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
