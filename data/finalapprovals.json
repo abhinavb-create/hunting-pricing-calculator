@@ -2377,5 +2377,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-02T07:52:37.984Z"
+  },
+  {
+    "requestId": "fa_mx5ywiteg4nair",
+    "merchantName": "Storehive",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1795502646409",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-02T10:13:02.402Z"
   }
 ]
