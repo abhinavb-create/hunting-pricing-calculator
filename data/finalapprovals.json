@@ -2365,5 +2365,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-02T06:34:12.166Z"
+  },
+  {
+    "requestId": "fa_mx5tvyhqh2ji1x",
+    "merchantName": "FliqaIndia",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1795600428141",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-02T07:52:37.984Z"
   }
 ]
