@@ -103104,8 +103104,8 @@
     "fileName": "MONGERBOX TRADE PRIVATE LIMITED-JFafY7K41rcGHs-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "MONGERBOX TRADE PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-02T05:38:11.013Z",
     "gmv": 2500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1Iix24vne0u1R01xPlKeJ7C_sNvqyGobs/view",
@@ -103601,6 +103601,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796128216785
+    "timestamp": 1796128216785,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
