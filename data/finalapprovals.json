@@ -2305,5 +2305,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-02T05:00:43.095Z"
+  },
+  {
+    "requestId": "fa_mx5nsfindkhmq4",
+    "merchantName": "Farmore Agrotech",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1793612753341",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-02T05:01:55.727Z"
   }
 ]
