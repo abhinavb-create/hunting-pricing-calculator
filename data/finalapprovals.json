@@ -2341,5 +2341,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": true,
     "timestamp": "2026-12-02T05:03:40.329Z"
+  },
+  {
+    "requestId": "fa_mx5nws6ztijgi1",
+    "merchantName": "Deeplinkly",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1791528206508",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-02T05:05:18.779Z"
   }
 ]
