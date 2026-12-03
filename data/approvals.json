@@ -107686,8 +107686,8 @@
     "fileName": "Kaunteya Overseas Private Limited-Cp7XXBHQkrFOOU-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "Kaunteya Overseas Private Limited",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-03T12:44:18.367Z",
     "gmv": 6000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/171eUHMPjyLqtUHdg2FYR3za9CIf2-ZHv/view",
@@ -108183,6 +108183,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796301768789
+    "timestamp": 1796301768789,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
