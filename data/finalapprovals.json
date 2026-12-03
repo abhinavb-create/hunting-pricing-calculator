@@ -2389,5 +2389,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-02T10:13:02.402Z"
+  },
+  {
+    "requestId": "fa_mx7eogaquvwmnr",
+    "merchantName": "Macelin",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1796204067023",
+    "notes": "Please revamp MAGIC CHECKOUT pricing as well",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-03T10:22:25.923Z"
   }
 ]
