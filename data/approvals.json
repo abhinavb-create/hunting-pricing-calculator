@@ -106674,8 +106674,8 @@
     "fileName": "AROGS WATCH-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "AROGS WATCH",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-03T06:42:13.836Z",
     "gmv": 60000000,
     "slabLabel": "5Cr & Above",
     "driveLink": "https://drive.google.com/file/d/142aV1YMmETRlaYjv5lJ4q8nXrLU8OiG9/view",
@@ -107171,6 +107171,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796280027007
+    "timestamp": 1796280027007,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
