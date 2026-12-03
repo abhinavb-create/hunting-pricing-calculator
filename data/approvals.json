@@ -106168,8 +106168,8 @@
     "fileName": "Perfect Collections-OOU67hi7zrxbKW-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "Perfect Collections",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-03T05:41:47.760Z",
     "gmv": 7000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/1xdoen4aiMXzXP_jK8g8yA62wyPp-kfYg/view",
@@ -106665,6 +106665,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796216960641
+    "timestamp": 1796216960641,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
