@@ -107180,8 +107180,8 @@
     "fileName": "jnbjnkjn-Razorpay-Proposal.pdf",
     "requesterEmail": "js.vamseetharan@razorpay.com",
     "merchantName": "jnbjnkjn",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-03T10:42:34.114Z",
     "gmv": 5600000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/1lMacfoR7gfDfNcmSm7RfMSQcip_Hc3-p/view",
@@ -107677,6 +107677,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796294396205
+    "timestamp": 1796294396205,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
