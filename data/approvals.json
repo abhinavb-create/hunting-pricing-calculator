@@ -108698,8 +108698,8 @@
     "fileName": "MINI GOLF MADNESS LLP-OhGt5em0QviSOI-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "MINI GOLF MADNESS LLP",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-04T10:05:59.350Z",
     "gmv": 2000000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1jSr5Y7Xm9vTuJjkwTmDPB40dclKJ4cqf/view",
@@ -109195,6 +109195,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796377742829
+    "timestamp": 1796377742829,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
