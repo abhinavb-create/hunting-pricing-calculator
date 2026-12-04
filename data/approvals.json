@@ -108192,8 +108192,8 @@
     "fileName": "Vama Studio-SJ9tP7Y2IM4ReH-Razorpay-Proposal.pdf",
     "requesterEmail": "shreya.chandra@razorpay.com",
     "merchantName": "Vama Studio",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-04T09:55:05.126Z",
     "gmv": 2000000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1CWTvfX_kBodk_MaB1XhNDym4iilDRNtK/view",
@@ -108689,7 +108689,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1796377729247
+    "timestamp": 1796377729247,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   },
   {
     "requestId": "mx8sx3vx7i0ck5",
