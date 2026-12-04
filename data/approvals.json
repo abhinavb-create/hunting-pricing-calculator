@@ -109204,8 +109204,8 @@
     "fileName": "Moto Torque-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "Moto Torque",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-04T11:00:00.280Z",
     "gmv": 10000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/19QEZy7kx_M4Jp7pAthXWJaOOigSqjGj_/view",
@@ -109701,6 +109701,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796380866525
+    "timestamp": 1796380866525,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
