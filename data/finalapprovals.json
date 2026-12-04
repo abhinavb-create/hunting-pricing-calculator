@@ -2461,5 +2461,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-04T10:07:27.250Z"
+  },
+  {
+    "requestId": "fa_mx8ttr8pga2779",
+    "merchantName": "No Name Perfume",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1796210403480",
+    "notes": "please map magic checkout at 0% as the shared commercials includes both pg and magic checkout pricing hence while raising keep magic checkout pricing at 0%",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-04T10:14:13.802Z"
   }
 ]
