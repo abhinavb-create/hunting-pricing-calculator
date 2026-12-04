@@ -2437,5 +2437,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-04T09:42:01.342Z"
+  },
+  {
+    "requestId": "fa_mx8taf7iresci6",
+    "merchantName": "Vama Studio",
+    "requesterEmail": "shreya.chandra@razorpay.com",
+    "versionIds": "ap_mx8swvyu25o13b",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-04T09:59:11.743Z"
   }
 ]
