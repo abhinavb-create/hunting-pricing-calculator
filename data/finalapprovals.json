@@ -2413,5 +2413,17 @@
     "teamGroup": "MM Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-03T10:45:04.312Z"
+  },
+  {
+    "requestId": "fa_mx8n7l4fepjhfn",
+    "merchantName": "Royale Collections",
+    "requesterEmail": "sainath.vishnugauri@razorpay.com",
+    "versionIds": "dl_1796365051184",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Competition Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-04T07:09:01.744Z"
   }
 ]
