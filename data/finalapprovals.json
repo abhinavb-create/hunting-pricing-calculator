@@ -2485,5 +2485,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-07T06:36:06.924Z"
+  },
+  {
+    "requestId": "fa_mxcwd5p2bl6bz4",
+    "merchantName": "Moto Torque",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "ap_mx8us4h104x4rz",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-07T06:36:22.935Z"
   }
 ]
