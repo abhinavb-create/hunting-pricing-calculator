@@ -111226,8 +111226,8 @@
     "fileName": "Flexy Pe-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "Flexy Pe",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-07T11:18:47.272Z",
     "gmv": 10000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1xE0K9mZfIi9BkuPCwtNHpP8dfsIIVuP-/view",
@@ -111723,6 +111723,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796638413268
+    "timestamp": 1796638413268,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
