@@ -110720,8 +110720,8 @@
     "fileName": "FrontLines EduTech Private Limited(FLM)-K9aNdeEAsAGGkC-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "FrontLines EduTech Private Limited(FLM)",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-07T09:21:28.412Z",
     "gmv": 30000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1fPVOz_kmWdG_kmFRMIYPudDV4WeZOSqt/view",
@@ -111217,6 +111217,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796635212275
+    "timestamp": 1796635212275,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
