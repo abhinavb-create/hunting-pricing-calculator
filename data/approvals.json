@@ -110214,8 +110214,8 @@
     "fileName": "Nirantra FinAccess-Razorpay-Proposal.pdf",
     "requesterEmail": "milind.singhbora@razorpay.com",
     "merchantName": "Nirantra FinAccess",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-07T05:48:07.764Z",
     "gmv": 15000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1moxNqzxuQlgYyD0LVCehZnO_P_6Wa0BX/view",
@@ -110711,6 +110711,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796621764988
+    "timestamp": 1796621764988,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
