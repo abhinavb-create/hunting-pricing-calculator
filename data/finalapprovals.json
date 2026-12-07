@@ -2497,5 +2497,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-07T06:36:22.935Z"
+  },
+  {
+    "requestId": "fa_mxd4woejiufkcc",
+    "merchantName": "Subtle Concepts",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1793353669277",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-07T10:35:30.572Z"
   }
 ]
