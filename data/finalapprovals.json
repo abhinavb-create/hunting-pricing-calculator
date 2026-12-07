@@ -2473,5 +2473,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-04T10:14:13.802Z"
+  },
+  {
+    "requestId": "fa_mxcwctcbozieuj",
+    "merchantName": "Mist & Mello",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1796285122563",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-07T06:36:06.924Z"
   }
 ]
