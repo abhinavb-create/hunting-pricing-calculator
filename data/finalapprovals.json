@@ -2509,5 +2509,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-07T10:35:30.572Z"
+  },
+  {
+    "requestId": "fa_mxe9soflyyhu7m",
+    "merchantName": "Kusumvandan",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "ap_mwue1quebgtq1x",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-08T05:40:08.242Z"
   }
 ]
