@@ -2521,5 +2521,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-08T05:40:08.242Z"
+  },
+  {
+    "requestId": "fa_mxfsi70qak7pn6",
+    "merchantName": "Qalaa activities to abilities",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1796621104357",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-09T07:11:37.994Z"
   }
 ]
