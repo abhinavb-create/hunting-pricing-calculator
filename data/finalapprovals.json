@@ -2545,5 +2545,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-09T09:13:12.032Z"
+  },
+  {
+    "requestId": "fa_mxfx2qnu1uk3ud",
+    "merchantName": "Abibin Academy",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1796212899276",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-09T09:19:35.035Z"
   }
 ]
