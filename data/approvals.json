@@ -113756,8 +113756,8 @@
     "fileName": "HELVIION WELLNESS PVT LTD-Razorpay-Proposal.pdf",
     "requesterEmail": "suman.dash@razorpay.com",
     "merchantName": "HELVIION WELLNESS PVT LTD",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-11T11:40:10.652Z",
     "gmv": 30000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1xJUerBJD4o-XS2V96ClMV9HxMYwmhOHG/view",
@@ -114253,6 +114253,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796989192979
+    "timestamp": 1796989192979,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
