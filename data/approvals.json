@@ -111732,8 +111732,8 @@
     "fileName": "SAS EasyOrders-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "SAS EasyOrders",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "rejected",
+    "resolvedAt": "2026-12-11T06:35:45.193Z",
     "gmv": 5000000,
     "slabLabel": "25L - 75L",
     "driveLink": "https://drive.google.com/file/d/13YU9KM2ptK1DxjBC-_G9Q1QfqjALuV7W/view",
@@ -112229,6 +112229,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796966691874
+    "timestamp": 1796966691874,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
