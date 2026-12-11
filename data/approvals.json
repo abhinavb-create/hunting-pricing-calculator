@@ -112744,8 +112744,8 @@
     "fileName": "HRIT University-Razorpay-Proposal.pdf",
     "requesterEmail": "suman.dash@razorpay.com",
     "merchantName": "HRIT University",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-11T08:17:30.040Z",
     "gmv": 30000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1SymoQQB1uBZFAxvE-R89fqZ8zNAyz3bD/view",
@@ -113241,6 +113241,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796976267467
+    "timestamp": 1796976267467,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
