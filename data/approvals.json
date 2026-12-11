@@ -113250,8 +113250,8 @@
     "fileName": "JRCS PRIVATE LIMITED-RB6vahRCnjVxjW-Razorpay-Proposal.pdf",
     "requesterEmail": "arpit.shukla@razorpay.com",
     "merchantName": "JRCS PRIVATE LIMITED",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-11T11:34:18.089Z",
     "gmv": 30000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1YCTNvQlvbHLP26OlEFcc4-Ah26k4Moo3/view",
@@ -113747,6 +113747,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1796977117375
+    "timestamp": 1796977117375,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
