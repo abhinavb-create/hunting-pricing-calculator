@@ -158,5 +158,13 @@
     "registeredAt": "2026-09-11T10:04:43.942Z",
     "lastSeen": "2026-09-25T10:25:24.121Z",
     "status": "active"
+  },
+  {
+    "email": "test@razorpay.com",
+    "name": "Test User",
+    "teamGroup": "Startup Hunting",
+    "registeredAt": "2026-12-14T09:23:48.114Z",
+    "lastSeen": "2026-12-14T09:23:48.114Z",
+    "status": "pending"
   }
 ]
