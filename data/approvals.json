@@ -114262,8 +114262,8 @@
     "fileName": "Nintara Baby-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "Nintara Baby",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-14T11:00:24.733Z",
     "gmv": 15000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1Mw4AWTg_zp3fXPVKHyYX75JIR9_1ZzKG/view",
@@ -114759,6 +114759,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797245760217
+    "timestamp": 1797245760217,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
