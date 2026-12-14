@@ -2557,5 +2557,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-09T09:19:35.035Z"
+  },
+  {
+    "requestId": "fa_mxmu242ixz0igz",
+    "merchantName": "Sambandh Matrimony",
+    "requesterEmail": "kirubhavani.b@razorpay.com",
+    "versionIds": "dl_1795583487475",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Competition Hunting",
+    "isSettlementRevamp": true,
+    "timestamp": "2026-12-14T05:29:30.139Z"
   }
 ]
