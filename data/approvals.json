@@ -115274,8 +115274,8 @@
     "fileName": "Samplify-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Samplify",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-15T09:42:57.841Z",
     "gmv": 2500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1E6gxM-tdL8Gdz4U9HQVGB-cjd5tT4yqW/view",
@@ -115771,6 +115771,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797327646537
+    "timestamp": 1797327646537,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
