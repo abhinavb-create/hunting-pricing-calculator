@@ -114768,8 +114768,8 @@
     "fileName": "Dreambig Ed-Edtech Private Limited-O7iynzdKMo56Vl-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Dreambig Ed-Edtech Private Limited",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-15T09:36:47.248Z",
     "gmv": 1000000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/13kL6rZU1fynq8Aw-beQXYVFG-d_mprVt/view",
@@ -115265,6 +115265,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797325776605
+    "timestamp": 1797325776605,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
