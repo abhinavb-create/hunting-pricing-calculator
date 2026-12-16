@@ -116286,8 +116286,8 @@
     "fileName": "Stepzero Labs Private Limited-SiZhEfVvFwgCWm-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Stepzero Labs Private Limited",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-16T08:52:10.374Z",
     "gmv": 300000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1kFr4T4fWTpQOFute55bDMWUzEhdKLqg7/view",
@@ -116785,6 +116785,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797404184034
+    "timestamp": 1797404184034,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
