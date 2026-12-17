@@ -117300,8 +117300,8 @@
     "fileName": "Bata India Limited-Razorpay-Proposal.pdf",
     "requesterEmail": "suman.dash@razorpay.com",
     "merchantName": "Bata India Limited",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-17T11:00:02.329Z",
     "gmv": 30000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1kh-DExvtr0BZxdCLutADWd0RVV2Ueqxd/view",
@@ -117799,6 +117799,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797505082452
+    "timestamp": 1797505082452,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
