@@ -119838,8 +119838,8 @@
     "fileName": "Path finder-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "Path finder",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "rejected",
+    "resolvedAt": "2026-12-18T09:47:13.343Z",
     "gmv": 8000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1jNxA38qjfkGL36QVcU_vTfQazLZn1MpG/view",
@@ -120337,7 +120337,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1797580927078
+    "timestamp": 1797580927078,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mxsqfqbwr2kn4y",
