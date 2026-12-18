@@ -121362,8 +121362,8 @@
     "fileName": "Grocery ( Path finder)-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "Grocery ( Path finder)",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-18T10:19:25.241Z",
     "gmv": 15000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/10pX5wbvYwRnohNR8UAwV0gWogTi-wR4o/view",
@@ -121861,7 +121861,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1797588275007
+    "timestamp": 1797588275007,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mxstph53p3w3jz",
