@@ -117808,8 +117808,8 @@
     "fileName": "pathfinder-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "pathfinder",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-18T07:58:57.165Z",
     "gmv": 20000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1ilCGpLOZa5f3KbE3lx7Z8Aqw6JOFjb47/view",
@@ -118307,7 +118307,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1797577088018
+    "timestamp": 1797577088018,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "mxsn2kfkcz237q",
