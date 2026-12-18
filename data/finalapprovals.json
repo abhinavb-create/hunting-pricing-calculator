@@ -2569,5 +2569,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": true,
     "timestamp": "2026-12-14T05:29:30.139Z"
+  },
+  {
+    "requestId": "fa_mxskkf35oxhgp8",
+    "merchantName": "BeeGees",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1797415516155",
+    "notes": "Please configure pricing for magic checkout as well and Please raise it on P0,",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-18T05:50:25.122Z"
   }
 ]
