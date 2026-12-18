@@ -2581,5 +2581,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-18T05:50:25.122Z"
+  },
+  {
+    "requestId": "fa_mxsso496jnq9kr",
+    "merchantName": "Offscript Garments LLP",
+    "requesterEmail": "shreya.chandra@razorpay.com",
+    "versionIds": "dl_1797495945779",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-18T09:37:14.637Z"
   }
 ]
