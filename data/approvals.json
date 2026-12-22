@@ -122378,8 +122378,8 @@
     "fileName": "Nivara Housing-Razorpay-Proposal.pdf",
     "requesterEmail": "suman.dash@razorpay.com",
     "merchantName": "Nivara Housing",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-22T12:40:01.109Z",
     "gmv": 10000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1ftCRjj1sbEVCd7jLfOvbJdCogPYNzoRV/view",
@@ -122877,6 +122877,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1797942892784
+    "timestamp": 1797942892784,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
