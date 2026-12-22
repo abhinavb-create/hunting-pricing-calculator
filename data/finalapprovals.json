@@ -2605,5 +2605,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-21T07:17:00.688Z"
+  },
+  {
+    "requestId": "fa_mxy9aa11qpvpr2",
+    "merchantName": "ZIBAA LIFESTYLE PRIVATE LIMITED",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "dl_1795425151610",
+    "notes": "Please revamp for magic checkout as well",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-22T05:21:13.286Z"
   }
 ]
