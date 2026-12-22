@@ -2617,5 +2617,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-22T05:21:13.286Z"
+  },
+  {
+    "requestId": "fa_mxyd9aof863lyt",
+    "merchantName": "M S K JEWELS",
+    "requesterEmail": "sainath.vishnugauri@razorpay.com",
+    "versionIds": "dl_1797487054478",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Competition Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-22T07:12:25.936Z"
   }
 ]
