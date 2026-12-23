@@ -122886,8 +122886,8 @@
     "fileName": "Greenovation-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Greenovation",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-23T06:42:51.183Z",
     "gmv": 1000000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1YJGiY1VSrGQTq3aoZfE6TnXyJQUnc9DP/view",
@@ -123385,7 +123385,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1798008026177
+    "timestamp": 1798008026177,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   },
   {
     "requestId": "mxzrlnxx12rdry",
