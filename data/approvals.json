@@ -123902,8 +123902,8 @@
     "fileName": "Pharmacy (path finder)-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "Pharmacy (path finder)",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-23T08:55:57.461Z",
     "gmv": 8000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1KFv8TfEePXUgvGj3vHzErQAKEzcXoQAq/view",
@@ -124401,7 +124401,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1798008401132
+    "timestamp": 1798008401132,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   },
   {
     "requestId": "mxzwb88nicm3b4",
