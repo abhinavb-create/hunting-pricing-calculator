@@ -124918,8 +124918,8 @@
     "fileName": "CodeWithHarry Private Limited-UDW1qU9ftC5YLr-Razorpay-Proposal.pdf",
     "requesterEmail": "kirubhavani.b@razorpay.com",
     "merchantName": "CodeWithHarry Private Limited",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-23T09:46:28.497Z",
     "gmv": 10000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1vRJ2o_SZoLFDINU3Wn0VyVdC1Nnl48K-/view",
@@ -125417,6 +125417,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1798018972799
+    "timestamp": 1798018972799,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
