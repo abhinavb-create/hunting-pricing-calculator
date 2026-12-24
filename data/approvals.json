@@ -125934,8 +125934,8 @@
     "fileName": "SWATI Cosmetics-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "SWATI Cosmetics",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-24T06:39:10.161Z",
     "gmv": 8000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1uJP3WkZiNeTnzo8eewwXn1qjvaWJw0gr/view",
@@ -126433,6 +126433,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1798093870328
+    "timestamp": 1798093870328,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
