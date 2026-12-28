@@ -126442,8 +126442,8 @@
     "fileName": "TENXPLUS CREATIONS-PuViYcDaVGOXMJ-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "TENXPLUS CREATIONS",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-28T05:53:35.217Z",
     "gmv": 40000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1whGLkzj43bEf0EUbfHXkaGy8sizwBCSM/view",
@@ -126941,6 +126941,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1798433827131
+    "timestamp": 1798433827131,
+    "leaderNote": "",
+    "resolvedBy": "abhinav.b@razorpay.com"
   }
 ]
