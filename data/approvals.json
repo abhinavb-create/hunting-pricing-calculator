@@ -127458,8 +127458,8 @@
     "fileName": "Meredian Watches-Razorpay-Proposal.pdf",
     "requesterEmail": "anam.imteyaz@razorpay.com",
     "merchantName": "Meredian Watches",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-28T11:26:39.827Z",
     "gmv": 20000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1lz3YYaHm-2DuWYoNQ0hjS8bNRD0WZet-/view",
@@ -127957,6 +127957,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1798455016320
+    "timestamp": 1798455016320,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
