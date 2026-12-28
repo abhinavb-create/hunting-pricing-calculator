@@ -127966,8 +127966,8 @@
     "fileName": "Veducate Skills & Technologies-U4GztdAVVFyA0J-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Veducate Skills & Technologies",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-28T11:53:24.641Z",
     "gmv": 500000,
     "slabLabel": "Upto 25 Lakhs",
     "driveLink": "https://drive.google.com/file/d/1aE0RFHunZq3B0lu2XAWrq9ErvIHiYADm/view",
@@ -128465,6 +128465,8 @@
       },
       "ver": 3
     },
-    "timestamp": 1798458546378
+    "timestamp": 1798458546378,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   }
 ]
