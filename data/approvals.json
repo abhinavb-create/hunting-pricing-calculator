@@ -126950,8 +126950,8 @@
     "fileName": "Wovoyage-AK20I2BTEaWE3P-Razorpay-Proposal.pdf",
     "requesterEmail": "nishi.agarwal@razorpay.com",
     "merchantName": "Wovoyage",
-    "status": "pending",
-    "resolvedAt": "",
+    "status": "approved",
+    "resolvedAt": "2026-12-28T11:26:08.708Z",
     "gmv": 10000000,
     "slabLabel": "75L - 5Cr",
     "driveLink": "https://drive.google.com/file/d/1I6DjkVbYidKQa1LpAMpplclxCPMfDBMW/view",
@@ -127449,7 +127449,9 @@
       },
       "ver": 3
     },
-    "timestamp": 1798454554853
+    "timestamp": 1798454554853,
+    "leaderNote": "",
+    "resolvedBy": "suman.dash@razorpay.com"
   },
   {
     "requestId": "my75obw3r3dh5g",
