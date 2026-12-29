@@ -2641,5 +2641,17 @@
     "teamGroup": "Competition Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-28T08:43:49.360Z"
+  },
+  {
+    "requestId": "fa_my8icen7ejyte2",
+    "merchantName": "Meredian Watches",
+    "requesterEmail": "anam.imteyaz@razorpay.com",
+    "versionIds": "ap_my75obw3r3dh5g",
+    "notes": "Please revamp for magic checkout as well",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Shopify Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-29T09:32:30.883Z"
   }
 ]
