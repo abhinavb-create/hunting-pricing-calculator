@@ -2701,5 +2701,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-30T09:03:44.242Z"
+  },
+  {
+    "requestId": "fa_my9ww9vlwghy5g",
+    "merchantName": "Arira AI",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1796706735441",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-30T09:07:38.625Z"
   }
 ]
