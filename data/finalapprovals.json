@@ -2653,5 +2653,17 @@
     "teamGroup": "Shopify Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-29T09:32:30.883Z"
+  },
+  {
+    "requestId": "fa_my9wmce6p6dw0h",
+    "merchantName": "Stepzero Labs Private Limited",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "ap_mxps1d8r2krj4d",
+    "notes": "Please revamp pricing.",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-30T08:59:55.327Z"
   }
 ]
