@@ -2665,5 +2665,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-30T08:59:55.327Z"
+  },
+  {
+    "requestId": "fa_my9wnmdpqf6qgz",
+    "merchantName": "Navrit AI private limited",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1797931239017",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-30T09:00:54.926Z"
   }
 ]
