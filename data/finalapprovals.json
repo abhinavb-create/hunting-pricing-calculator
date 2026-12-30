@@ -2689,5 +2689,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-30T09:02:18.142Z"
+  },
+  {
+    "requestId": "fa_my9wr90yotdpcf",
+    "merchantName": "Tapza Technologies",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1796019701487",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-30T09:03:44.242Z"
   }
 ]
