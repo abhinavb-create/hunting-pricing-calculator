@@ -2713,5 +2713,17 @@
     "teamGroup": "Startup Hunting",
     "isSettlementRevamp": false,
     "timestamp": "2026-12-30T09:07:38.625Z"
+  },
+  {
+    "requestId": "fa_my9x0gwlmahsn6",
+    "merchantName": "GogoPogo Private Limited",
+    "requesterEmail": "nishi.agarwal@razorpay.com",
+    "versionIds": "dl_1795510438321",
+    "notes": "",
+    "status": "pending",
+    "resolvedAt": "",
+    "teamGroup": "Startup Hunting",
+    "isSettlementRevamp": false,
+    "timestamp": "2026-12-30T09:10:54.358Z"
   }
 ]
